@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Running Models &bull; Beginner's Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>Running Models</h1>
+  <p>Ollama Models: A Beginner's Manual &bull; Asdale Dynamics, LLC</p>
+</header>
+<nav>
+  <a href="index.html">Overview</a>
+  <a href="what-is-ollama.html">What Is Ollama?</a>
+  <a href="finding-models.html">Finding Models</a>
+  <a href="installing-models.html">Installing Models</a>
+  <a href="running-models.html">Running Models</a>
+  <a href="model-selection-chart.html">Model Chart (Printable)</a>
+  <a href="faq.html">FAQ</a>
+</nav>
+<main>
+  <h2>Start a chat</h2>
+  <pre><code>ollama run qwen3:4b</code></pre>
+  <p>Type your question and press Enter. The model replies right in your terminal.</p>
+  <p>To leave the chat, type <code>/bye</code> and press Enter, or press Ctrl+D.</p>
+  <h2>Useful commands</h2>
+  <table>
+    <thead>
+      <tr><th>Command</th><th>What it does</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>ollama run &lt;name&gt;</code></td><td>Start chatting with a model</td></tr>
+      <tr><td><code>ollama list</code></td><td>See installed models</td></tr>
+      <tr><td><code>ollama pull &lt;name&gt;</code></td><td>Download a new model</td></tr>
+      <tr><td><code>ollama rm &lt;name&gt;</code></td><td>Remove a model to free space</td></tr>
+      <tr><td><code>ollama ps</code></td><td>See which models are running in memory</td></tr>
+    </tbody>
+  </table>
+  <h2>Tips</h2>
+  <ul>
+    <li>The first reply after starting a model can take a few seconds while the model loads into memory.</li>
+    <li>Usually one model runs in memory at a time. Starting a new model unloads the previous one.</li>
+    <li>Chats are not saved between sessions unless you copy them yourself.</li>
+    <li>Works offline after the model is downloaded.</li>
+  </ul>
+  <p><a href="model-selection-chart.html">Next: Model Selection Chart &rarr;</a></p>
+</main>
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC &mdash; MIT License &bull; <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Installing Models &bull; Beginner's Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>Installing Models</h1>
+  <p>Ollama Models: A Beginner's Manual &bull; Asdale Dynamics, LLC</p>
+</header>
+<nav>
+  <a href="index.html">Overview</a>
+  <a href="what-is-ollama.html">What Is Ollama?</a>
+  <a href="finding-models.html">Finding Models</a>
+  <a href="installing-models.html">Installing Models</a>
+  <a href="running-models.html">Running Models</a>
+  <a href="model-selection-chart.html">Model Chart (Printable)</a>
+  <a href="faq.html">FAQ</a>
+</nav>
+<main>
+  <h2>Step 1: Install Ollama</h2>
+  <ol>
+    <li>Go to <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a> and download Ollama for Windows, macOS, or Linux.</li>
+    <li>Run the installer and follow the prompts.</li>
+    <li>Open a terminal:
+      <ul>
+        <li>Windows: Command Prompt or PowerShell</li>
+        <li>macOS: Terminal</li>
+        <li>Linux: your terminal application</li>
+      </ul>
+    </li>
+    <li>Type <code>ollama --version</code> and press Enter. You should see a version number &mdash; that means Ollama is installed.</li>
+  </ol>
+  <h2>Step 2: Download (pull) a model</h2>
+  <ol>
+    <li>In the terminal, type:</li>
+  </ol>
+  <pre><code>ollama pull qwen3:4b</code></pre>
+  <p>Replace <code>qwen3:4b</code> with any model name you chose from the library.</p>
+  <ol start="2">
+    <li>Wait for the download to finish. A 4B model is usually 2&ndash;3 GB, so this can take several minutes on a typical connection.</li>
+    <li>When it is done, you will see a success message.</li>
+  </ol>
+  <h2>Step 3: Confirm it is installed</h2>
+  <pre><code>ollama list</code></pre>
+  <p>You should see your model in the list.</p>
+  <h2>Tips</h2>
+  <ul>
+    <li>You can pause and resume downloads &mdash; Ollama picks up where it left off.</li>
+    <li>No account or login is ever required.</li>
+    <li>Each model takes roughly its size in disk space (2&ndash;4 GB per model is a good planning number).</li>
+  </ul>
+  <p><a href="running-models.html">Next: Running Models &rarr;</a></p>
+</main>
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC &mdash; MIT License &bull; <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>
+</footer>
+</body>
+</html>

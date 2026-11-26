@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Model Selection Chart (Printable) &bull; Beginner's Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>Model Selection Chart (Printable)</h1>
+  <p>Ollama Models: A Beginner's Manual &bull; Asdale Dynamics, LLC</p>
+</header>
+<nav>
+  <a href="index.html">Overview</a>
+  <a href="what-is-ollama.html">What Is Ollama?</a>
+  <a href="finding-models.html">Finding Models</a>
+  <a href="installing-models.html">Installing Models</a>
+  <a href="running-models.html">Running Models</a>
+  <a href="model-selection-chart.html">Model Chart (Printable)</a>
+  <a href="faq.html">FAQ</a>
+</nav>
+<main>
+  <p>This chart helps you pick a model that fits your computer. Print this page and keep it handy.</p>
+  <p class="print-hint">Tip: use your browser's Print command. The navigation and headers hide automatically when printed.</p>
+  <h2>Rule of thumb</h2>
+  <p>A model needs roughly its size in RAM, plus 2&ndash;4 GB for your operating system and other apps. If you have 8 GB of RAM total, aim for models up to about 3&ndash;4B.</p>
+  <h2>Printable chart</h2>
+  <table>
+    <thead>
+      <tr><th>Model</th><th>Size</th><th>Rough RAM needed</th><th>Good for</th><th>Not ideal for</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>llama3.2:1b</code></td><td>~1 GB</td><td>2&ndash;3 GB</td><td>Very fast, simple questions, old computers</td><td>Complex tasks</td></tr>
+      <tr><td><code>qwen3:1.7b</code></td><td>~1.3 GB</td><td>2&ndash;4 GB</td><td>Fast chats, summarizing</td><td>Hard reasoning, coding</td></tr>
+      <tr><td><code>llama3.2:3b</code></td><td>~2 GB</td><td>3&ndash;5 GB</td><td>Everyday chat, writing help</td><td>Long documents</td></tr>
+      <tr><td><code>qwen3:4b</code></td><td>~2.7 GB</td><td>4&ndash;6 GB</td><td>Writing, coding help, general use</td><td>Heavy reasoning</td></tr>
+      <tr><td><code>gemma3:4b</code></td><td>~2.6 GB</td><td>4&ndash;6 GB</td><td>General chat, instruction following</td><td>Large codebases</td></tr>
+      <tr><td><code>phi4-mini:3.8b</code></td><td>~2.3 GB</td><td>4&ndash;6 GB</td><td>Reasoning, math, coding</td><td>Huge context</td></tr>
+      <tr><td><code>qwen3:8b</code></td><td>~5.2 GB</td><td>7&ndash;10 GB</td><td>Smarter writing, coding, analysis</td><td>8 GB RAM computers</td></tr>
+      <tr><td><code>deepseek-r1:8b</code></td><td>~4.9 GB</td><td>6&ndash;9 GB</td><td>Math, logic, step-by-step reasoning</td><td>Casual chat (slow)</td></tr>
+      <tr><td><code>deepseek-r1:14b</code></td><td>~9 GB</td><td>11&ndash;14 GB</td><td>Hard reasoning tasks</td><td>Most laptops</td></tr>
+    </tbody>
+  </table>
+  <h2>How to read "RAM needed"</h2>
+  <p>This is total RAM your computer should have available, not just the model size. Close other apps (browser tabs, etc.) to free up RAM before running bigger models.</p>
+  <p>If your computer feels slow, switch to a smaller model. There is no penalty for starting small.</p>
+  <p><a href="faq.html">Next: FAQ &rarr;</a></p>
+</main>
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC &mdash; MIT License &bull; <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>
+</footer>
+</body>
+</html>
