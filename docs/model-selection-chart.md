@@ -2,9 +2,13 @@
 
 This chart helps you pick a model that fits your computer. Print this page and keep it handy.
 
+**Tip:** Use your browser's Print command. The navigation and headers hide automatically when printed.
+
 ## Rule of thumb
 
 A model needs roughly its size in RAM, plus 2–4 GB for your operating system and other apps. If you have 8 GB of RAM total, aim for models up to about 3–4B.
+
+Don't have 8 GB? No problem. Smaller models (1B–2B) run well on modest hardware. Start small — there's no penalty for beginning with a smaller model and moving up later.
 
 ## Printable chart
 
@@ -25,3 +29,7 @@ A model needs roughly its size in RAM, plus 2–4 GB for your operating system a
 This is total RAM your computer should have available, not just the model size. Close other apps (browser tabs, etc.) to free up RAM before running bigger models.
 
 If your computer feels slow, switch to a smaller model. There is no penalty for starting small.
+
+## A friendly suggestion
+
+Start with `llama3.2:3b` or `qwen3:4b` if your computer has 8 GB of RAM or more. If you're on an older machine, try `llama3.2:1b` or `qwen3:1.7b`. You can always download a bigger model later.

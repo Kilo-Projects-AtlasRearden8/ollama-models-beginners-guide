@@ -2,19 +2,19 @@
 
 ## What was built
 
-A beginner manual for finding, installing, and running Ollama models on any computer, written plain-English, step by step, for Dylan Asdale / Asdale Dynamics, LLC.
+A beginner manual for finding, installing, and running Ollama models on any computer, written plain-English, step by step, for Dylan Asdale / Asdale Dynamics, LLC. Tone is warm and friendly ("like a friend would"), never condescending.
 
 - `docs/` — the manual in Markdown (7 pages):
-  - `index.md` — overview, who it's for, what you'll learn
-  - `what-is-ollama.md` — what Ollama is, why local models matter
+  - `index.md` — overview, who it's for, 30-second quick start, credit
+  - `what-is-ollama.md` — what Ollama is, why local models matter, what you need
   - `finding-models.md` — browsing ollama.com/library without an account
   - `installing-models.md` — install Ollama, `ollama pull`, verify with `ollama list`
-  - `running-models.md` — `ollama run`, useful commands, tips
+  - `running-models.md` — `ollama run`, useful commands, try-it-out prompts
   - `model-selection-chart.md` — printable model-selection chart (9 models, size/RAM/use cases)
   - `faq.md` — common questions (no account, no keys, offline, privacy, not medical advice)
 - `site/` — a static HTML version of the same manual (7 pages + shared CSS)
   - `site/assets/style.css` — includes `@media print` styles that hide navigation so the chart prints cleanly
-- `README.md` — project overview, credits Asdale Dynamics, LLC, MIT license note
+- `README.md` — project overview, audience, what's inside, how to use, quick start, credit, license
 - `LICENSE` — MIT License, copyright line exactly `Copyright (c) 2026 Asdale Dynamics, LLC`
 - `verify.py` — verification script
 - `STATUS.md` — this file
@@ -38,7 +38,7 @@ The Markdown source lives in `docs/` and mirrors the HTML.
 Ran `python3 verify.py` (118 checks): **118 passed, 0 failed**.
 
 Verified:
-- All expected files exist (LICENSE, README.md, 7 docs, 7 HTML pages, CSS)
+- All expected files exist (LICENSE, README.md, 7 docs, 7 HTML pages, CSS, verify.py)
 - `LICENSE` contains the exact line `Copyright (c) 2026 Asdale Dynamics, LLC`
 - `README.md` credits Asdale Dynamics, LLC
 - Every HTML page has a `<title>`, `<main>`, and a stylesheet link

@@ -26,3 +26,6 @@ Yes — try a 1B model like llama3.2:1b or qwen3:1.7b. They run on modest hardwa
 
 **Is this medical advice?**
 No. This guide is education only. If you are a healthcare worker exploring AI, talk to your organization about privacy and policy before using AI with patient data.
+
+**Where can I learn more?**
+Visit dylanasdale.github.io for more beginner-friendly AI guides from Dylan Asdale and Asdale Dynamics, LLC.
